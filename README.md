@@ -126,8 +126,6 @@ Developed by BSIT students of Laguna State Polytechnic University – Siniloan C
 
 **Academic Year:** 2026
 
-**Presented to:** Jayson Llanes and Glaizzes of CCS
-
 ---
 
 *Pixel Sprout: Grow Through Knowledge – Learn, Grow, and Reach Your Final Stage!* 🌱
