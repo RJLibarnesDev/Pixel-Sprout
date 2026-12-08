@@ -70,24 +70,20 @@ Similarly, `TextQuestion` can be used wherever a `Question` object is expected, 
 The project contains the following Java source files:
 
 ```text
-CODE PIXEL SPROUT/
+Pixel-Sprout/
 │
-├── res/
+├── README.md
 │
-├── GameFrame.java
-├── GamePanel.java
-├── KeyHandler.java
-├── Main.java
-├── MenuPanel.java
-├── OverlayPanel.java
-├── Player.java
-├── Question.java
-├── QuestionManager.java
-├── QuizDialog.java
-├── QWaterDrop.java
-├── Sound.java
-├── Sprout.java
-└── WaterDrop.java
+└── Game/
+    ├── res/
+    │   ├── Sound/
+    │   └── images...
+    ├── GameFrame.java
+    ├── GamePanel.java
+    ├── Main.java
+    ├── Player.java
+    ├── Question.java
+    └── ...
 ```
 
 ## 🚀 How to Run
